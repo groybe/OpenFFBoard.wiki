@@ -18,6 +18,7 @@ At the moment the software is far from finished. Features may not work completel
 |[Power Supply](#PowerSupply)|
 |[Steering Wheels](#SteeringWheels)|
 |[Cables](#Cables)|
+|[Wiring Diagrams](#WiringDiagrams)|
 |[Misc](#Misc)|
 
 ## General
@@ -109,6 +110,16 @@ Adapters and quick releases can also be bought enabling a fully customisable set
 
 When ordering from Mige there are 3m cables already included. The included cables are shielded and can be used with the OpenFFBoard.<br> 
 Power cables and the encoder need to be connected to the OpenFFBoard through a connector. Depending on the board design you need to order the correct connector type.
+
+## WiringDiagrams
+
+Bellow are some simplified wiring diagrams for specific use cases.
+
+### Vesc with 3rd party stm32 board
+
+<a href="img/vesc_3rdparty.jpg">
+    <img width="500" height="300" src="img/vesc_3rdparty.jpg">
+</a>
 
 ## Misc
 
