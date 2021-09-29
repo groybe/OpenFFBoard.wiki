@@ -115,16 +115,14 @@ Power cables and the encoder need to be connected to the OpenFFBoard through a c
 
 Bellow are some simplified wiring diagrams for specific use cases.
 
-### G25 and G27 Pedals/Shifter
-
-G25
+### G25 Pedals/Shifter
 <a href="img/wiring_diagrams/g25.jpg">
-    <img width="500" height="300" src="img/wiring_diagrams/vesc_3rdparty.jpg">
+    <img width="250" height="150" src="img/wiring_diagrams/g25.jpg">
 </a>
 
-G27
+### G27 Pedals/Shifter
 <a href="img/wiring_diagrams/g27.jpg">
-    <img width="500" height="300" src="img/wiring_diagrams/vesc_3rdparty.jpg">
+    <img width="250" height="150" src="img/wiring_diagrams/g27.jpg">
 </a>
 
 ### Vesc with 3rd party stm32 board
